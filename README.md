@@ -1,93 +1,45 @@
 <div align="center">
 
-# ⚡ Cristhian Rodríguez
-### **Ingeniero de Sistemas | Desarrollador FullStack**
-*Especializado en la construcción de sistemas críticos y automatización de procesos empresariales.*
+<img src="./assets/banner.svg" alt="Cristhian Rodríguez — Ingeniero de Sistemas y Full Stack Developer" width="100%" />
 
+<img src="./assets/h-sobre.svg" alt="01 · Sobre mí" width="100%" />
+<img src="./assets/terminal.svg" alt="Presentación en formato terminal" width="100%" />
+
+<img src="./assets/h-stack.svg" alt="02 · Stack tecnológico" width="100%" />
+<img src="./assets/stack.svg" alt="React, TypeScript, Node.js, PostgreSQL, Docker, Linux" width="100%" />
+
+<img src="./assets/h-proyecto.svg" alt="03 · Proyecto destacado" width="100%" />
+<a href="https://github.com/cris-rod96/erp-aroma-de-oro-client">
+  <img src="./assets/project.svg" alt="ERP Aroma de Oro — sistema de gestión para exportadoras de cacao y granos" width="100%" />
+</a>
+
+<img src="./assets/h-actividad.svg" alt="04 · Actividad en GitHub" width="100%" />
 <p align="center">
-  <img src="https://img.shields.io/badge/Estado-Abierto%20a%20Proyectos-00f2ff?style=for-the-badge&logo=rocket&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ecuador-Residente-FFD700?style=for-the-badge&logo=google-maps&logoColor=black" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api?username=cris-rod96&show_icons=true&include_all_commits=true&hide_border=false&border_color=1c2547&bg_color=05060f&title_color=00f0ff&icon_color=8b5cf6&text_color=c9d4ff&ring_color=ff3df2&border_radius=16&custom_title=Estad%C3%ADsticas" alt="Estadísticas de GitHub" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cris-rod96&layout=compact&hide_border=false&border_color=1c2547&bg_color=05060f&title_color=00f0ff&text_color=c9d4ff&border_radius=16&custom_title=Lenguajes" alt="Lenguajes más usados" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cris-rod96&background=05060f&border=1c2547&stroke=1c2547&ring=00f0ff&fire=ff3df2&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00f0ff&sideLabels=c9d4ff&dates=7b88b8&border_radius=16&locale=es" alt="Racha de contribuciones" width="85%" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cris-rod96&bg_color=05060f&color=c9d4ff&line=8b5cf6&point=00f0ff&area=true&area_color=8b5cf6&hide_border=true&title_color=00f0ff&custom_title=Contribuciones" alt="Gráfico de contribuciones" width="95%" />
 </p>
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=220&section=header&text=Ingeniería%20de%20Sistemas&fontSize=40&animation=fadeIn&fontAlignY=35" width="100%" />
-
-</div>
-
-## 🌐 Perfil Profesional
-Soy un desarrollador orientado a resultados que combina el rigor técnico con la visión de negocio. Mi enfoque principal es la creación de **Sistemas ERP y SaaS** que eliminan cuellos de botella operativos.
-
-- 💎 **Especialidad:** Desarrollo integral con **React, Node.js y PostgreSQL**.
-- 🏗️ **Arquitectura:** Implementación de patrones de diseño, SOLID y Clean Code.
-- 🐧 **Entorno:** Experto en administración de servidores **Linux** y flujos de trabajo en terminal.
-- 🎓 **Hito Reciente:** Graduado en Ingeniería de Sistemas.
-
----
-
-## 🚀 Proyectos que Marcan la Diferencia
-
-### 🛡️ ERP Aroma de Oro (Cacao & Granos)
-> **Desarrollo Líder:** Sistema de gestión de recursos para exportadoras.
-- **Impacto:** Automatización del 100% de la trazabilidad de productos y facturación legal.
-- **Logro Técnico:** Diseño de base de datos relacional optimizada para miles de transacciones diarias.
-- [**Ver Proyecto en GitHub →**](https://github.com/cris-rod96/erp-aroma-de-oro-client)
-
----
-
-## 🛠️ Stack Tecnológico & Especialización
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><strong>Frontend Core</strong></td>
-    <td align="center" width="33%"><strong>Backend & Logic</strong></td>
-    <td align="center" width="33%"><strong>DevOps & Data</strong></td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=react,vite,ts,tailwind,redux" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,js,sequelize" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres,linux,docker,git,postman" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧠 Metodología de Trabajo
-| **Análisis** | **Desarrollo** | **Despliegue** |
-| :--- | :--- | :--- |
-| Entender el problema real del cliente. | Código limpio, testeable y escalable. | Entornos Linux seguros y optimizados. |
-
----
-
-## 📈 Estadísticas de Ingeniería
-<p align="center">
-  <img width="480" src="https://github-readme-stats.vercel.app/api?username=cris-rod96&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&title_color=00f2ff&text_color=ffffff&icon_color=00f2ff" />
-  <img width="375" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cris-rod96&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&title_color=00f2ff&text_color=ffffff" />
-</p>
+<!--
+  SERPIENTE ANIMADA (opcional): después de la primera ejecución del workflow
+  .github/workflows/snake.yml, borra estas marcas de comentario:
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cris-rod96&theme=tokyonight&hide_border=true&stroke=00f2ff&ring=00f2ff&fire=00f2ff" width="100%" />
+  <img src="https://raw.githubusercontent.com/cris-rod96/cris-rod96/output/snake.svg" alt="Serpiente de contribuciones" width="95%" />
 </p>
+-->
 
----
+<img src="./assets/h-contacto.svg" alt="05 · Contacto" width="100%" />
+<img src="./assets/cta.svg" alt="¿Tienes un proyecto en mente? Hablemos." width="100%" />
 
-## 📫 Hablemos de tu próximo gran proyecto
-<p align="center">
-  <a href="mailto:crisrodam1996@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-crisrodam1996@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/cristhian-rodriguez-659779205">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar_Profesionalmente-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<a href="mailto:crisrodam1996@gmail.com"><img src="./assets/btn-email.svg" alt="Escríbeme por correo" height="92" /></a>
+<a href="https://www.linkedin.com/in/cristhian-rodriguez-659779205"><img src="./assets/btn-linkedin.svg" alt="Conecta en LinkedIn" height="92" /></a>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=cris-rod96&color=00f2ff&style=flat-square&label=PERFIL+ANALIZADO+POR+VISITANTES" />
-  <br>
-  <sub>*"La mejor forma de predecir el futuro es programándolo."*</sub>
+<img src="./assets/footer.svg" alt="Diseñado y construido por Cristhian Rodríguez" width="100%" />
+
 </div>
